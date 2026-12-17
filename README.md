@@ -2,7 +2,7 @@
 
 End-to-end e-commerce funnel analysis covering data cleaning in **Excel**, validation and segmentation in **MySQL**, interactive KPI dashboarding in **Power BI**, and an executive report with prioritized revenue recommendations.
 
-![FunnelIQ Dashboard Overview](powerbi/dashboard_overview.png)
+![FunnelIQ Dashboard Overview](C:\Users\Shubham\OneDrive\Desktop\saurabh\FunnelIQ_Project\PowerBI\dashboard_overview.png)
 
 ## Project Scope & Headline KPIs
 
